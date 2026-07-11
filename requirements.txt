@@ -1,0 +1,6 @@
+numpy
+rasterio
+shapely
+pyproj
+flask
+pymavlink
